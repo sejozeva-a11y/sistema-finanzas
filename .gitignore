@@ -1,0 +1,16 @@
+# Entorno virtual
+venv/
+env/
+ENV/
+
+# Carpeta de Visual Studio
+.vs/
+.vscode/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Base de datos
+db.sqlite3
